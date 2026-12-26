@@ -1850,7 +1850,7 @@ __metadata:
     rimraf: ^5.0.10
     semver: ^7.8.6
     typescript: ^5.4.5
-    utf-8-validate: ^6.1.0
+    utf-8-validate: ^6.2.0
   dependenciesMeta:
     bufferutil:
       optional: true
@@ -5979,13 +5979,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"utf-8-validate@npm:^6.1.0":
-  version: 6.1.0
-  resolution: "utf-8-validate@npm:6.1.0"
+"utf-8-validate@npm:^6.2.0":
+  version: 6.2.0
+  resolution: "utf-8-validate@npm:6.2.0"
   dependencies:
     node-gyp: latest
     node-gyp-build: ^4.3.0
-  checksum: cfd9a598e6427eb16db5c49d90ed24fb037911db010ec3db69954867744a0c86977686c5fcfb4cc113f975381aabee94b187fd6a4aad0ecb0554fafdbe1c6627
+  checksum: e167b3bed67320ef877d9287c9012ac12ddfbd53c2e50a343cc0afa19e1e2e009472f675a1981c96d4daf1834a687d2f031af044cd934b21f248222e0122c3fd
   languageName: node
   linkType: hard
 
