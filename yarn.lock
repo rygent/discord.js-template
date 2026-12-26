@@ -1391,13 +1391,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bufferutil@npm:^4.2.0":
-  version: 4.2.0
-  resolution: "bufferutil@npm:4.2.0"
+"bufferutil@npm:^4.3.0":
+  version: 4.3.0
+  resolution: "bufferutil@npm:4.3.0"
   dependencies:
     node-gyp: latest
     node-gyp-build: ^4.3.0
-  checksum: 9397ba1ea636e026399e21840e170ecc76e196131f5d3f67ccbdeab9405183395281515ca9eed63d965c2fc502494b40dbce9233bb050e0af5e1ff60a5cdfd4e
+  checksum: 1ce5d443fe7ffc792ea534fcf4c9261b5853cd2a504b3332319e19d9cad48c18f48f4df19c44991cf7e98d16d7e6e05148832e50c09d9f1ee7fc329adf97d55b
   languageName: node
   linkType: hard
 
@@ -1835,7 +1835,7 @@ __metadata:
     "@types/node": ^20.19.43
     "@typescript-eslint/eslint-plugin": ^6.21.0
     "@typescript-eslint/parser": ^6.21.0
-    bufferutil: ^4.2.0
+    bufferutil: ^4.3.0
     colorette: ^2.0.20
     commander: ^11.1.0
     discord.js: ^14.13.0
